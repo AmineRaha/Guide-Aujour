@@ -8,3 +8,37 @@
 .md-nav--secondary .md-nav__link{padding:.35rem .55rem;margin:.12rem 0;border-radius:.3rem}
 .md-nav--secondary .md-nav__link:is(:hover,.md-nav__link--active){background:rgba(24,170,151,.12);color:var(--md-typeset-a-color)}
 .md-tabs__item--active{border-bottom:3px solid #63dbc6}
+
+/* Pages without side navigation */
+.md-content:has(.destinations), .md-content:has(#note-search) {max-width:52rem;margin-inline:auto;width:100%}
+.md-typeset {--line:var(--md-default-fg-color--lightest);--wash:rgba(16,157,144,.08)}
+.destinations {display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin:1.8rem 0}
+.md-typeset .destinations p {display:flex;margin:0}
+.destinations a {flex:1;display:flex;flex-direction:column;padding:1.4rem;border:1px solid var(--line);border-top:4px solid #158f84;border-radius:.55rem;font-weight:600}
+.destinations strong {font-size:1.25rem;color:var(--md-default-fg-color)}
+.destinations span {flex:1;margin:.5rem 0 1.6rem;color:var(--md-default-fg-color);font-weight:400}
+.destinations a:hover,.year-group summary:hover {background:var(--wash)}
+#note-search {display:flex;gap:1rem;align-items:center;margin:1rem 0;color:var(--md-default-fg-color--light);font-size:.74rem}
+#note-search input {flex:1;min-width:0;border:1px solid var(--md-default-fg-color--lighter);border-radius:.4rem;padding:.62rem .8rem;background:transparent;color:var(--md-default-fg-color);font-size:.8rem}
+#note-search input:focus {outline:2px solid var(--md-typeset-a-color)}
+.md-typeset details.year-group {padding:0;border:1px solid var(--line);border-radius:.55rem;box-shadow:none;overflow:hidden;margin:.8rem 0;font-size:.8rem;scroll-margin-top:6rem}
+.md-typeset .year-group summary {display:flex;align-items:center;gap:.65rem;margin:0;padding:.8rem 1rem;cursor:pointer;font-size:1rem;background:var(--wash);border:0;list-style:none}
+.md-typeset .year-group summary::before,.year-group summary::-webkit-details-marker {display:none}
+.md-typeset .year-group summary::after {content:"";position:static;mask:none;background:none;width:.42rem;height:.42rem;margin-left:auto;border:solid var(--md-typeset-a-color);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.md-typeset .year-group[open] summary::after {transform:rotate(225deg)}
+.year-group summary span {font-size:.68rem;font-weight:600;color:var(--md-typeset-a-color)}
+.md-typeset .year-group .note-card {display:grid;grid-template-columns:1fr auto;gap:.2rem 1rem;align-items:center;border:1px solid var(--line);border-radius:.4rem;margin:.65rem;padding:.8rem;scroll-margin-top:6rem}
+.md-typeset .note-card h3,.md-typeset .note-card p {margin:0;grid-column:1}
+.md-typeset .note-card h3 {font-size:.83rem;font-weight:650}
+.note-card h3 span {display:block;font-size:.65rem;color:var(--md-typeset-a-color);letter-spacing:.04em;margin-bottom:.18rem}
+.note-card p {font-size:.74rem;line-height:1.5}
+.md-typeset .note-card a {grid-area:1/2/3/3;border:1px solid currentColor;padding:.4rem .65rem;border-radius:.35rem;font-weight:650;font-size:.72rem;white-space:nowrap}
+.md-typeset .note-card a:hover {background:var(--md-typeset-a-color);color:var(--md-default-bg-color)}
+.md-typeset .year-group[hidden],.md-typeset .note-card[hidden] {display:none!important}
+@media(max-width:40rem){
+  .destinations {grid-template-columns:1fr}
+  .md-typeset .year-group .note-card {margin:.4rem;padding:.65rem;column-gap:.4rem}
+  .md-typeset .note-card a {grid-row:1}
+  .md-typeset .note-card p {grid-column:1/-1}
+  #note-search {gap:.5rem;font-size:.65rem}
+}

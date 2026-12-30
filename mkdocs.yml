@@ -1,6 +1,6 @@
 site_name: Guide Aujour
 site_url: https://amineraha.github.io/Guide-Aujour/
-site_description: Glossaire des termes et sigles de gestion budgétaire
+site_description: Glossaire et notes d’information sur la gestion des dépenses du personnel
 theme:
   name: material
   language: fr
@@ -35,7 +35,10 @@ plugins:
       type: date
 markdown_extensions:
   - attr_list
+  - md_in_html
+extra_javascript: [assets/notes.js]
 extra_css: [assets/guide.css]
 nav:
-  - Glossaire: index.md
+  - Accueil: index.md
+  - Glossaire: glossaire/index.md
   - Notes d’information: notes.md

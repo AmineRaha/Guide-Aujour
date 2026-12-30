@@ -12,7 +12,9 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m mkdocs serve
 ```
 
-Ouvrez http://127.0.0.1:8000/ et modifiez [docs/index.md](docs/index.md). Utilisez un titre de niveau 2 (`## Terme`) pour chaque définition. Le menu latéral reprend automatiquement les titres dans leur ordre d’apparition.
+Ouvrez http://127.0.0.1:8000/ et modifiez [docs/glossaire/index.md](docs/index.md). Utilisez un titre de niveau 2 (`## Terme`) pour chaque définition. Le menu latéral reprend automatiquement les titres dans leur ordre d’apparition.
+
+Les pages courantes masquent la barre latérale avec `hide` dans leur en-tête. Pour un guide pas à pas, omettez ce bloc et utilisez des titres de niveau 2 pour les étapes.
 
 ## Publication
 

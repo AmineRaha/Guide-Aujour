@@ -1,6 +1,12 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Notes d’information
 
-Sélectionnez un titre pour ouvrir le PDF dans un nouvel onglet. Les copies identiques sont regroupées.
+<div id="note-search"></div>
 
 ## 2026
 

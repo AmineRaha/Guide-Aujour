@@ -1,25 +1,17 @@
-# Glossaire
+---
+hide:
+  - navigation
+  - toc
+---
 
-## Date d’effet
+# Guide Aujour
 
-Jour à partir duquel un changement s’applique.
+Retrouvez les définitions et les notes d’information sur la gestion des dépenses du personnel.
 
-## Date de référence
+<div class="destinations" markdown="1">
 
-Jour choisi pour observer une situation.
+[**Glossaire** <span>Consultez les sigles et les termes de gestion budgétaire.</span> Ouvrir le glossaire](glossaire/index.md)
 
-## EB
+[**Notes d’information** <span>Recherchez une note par année, numéro ou sujet et ouvrez son PDF.</span> Parcourir les notes](notes.md)
 
-Entité budgétaire à laquelle un poste est rattaché.
-
-## PB
-
-Poste budgétaire.
-
-## Périmètre
-
-Ensemble des entités et des postes inclus dans un calcul.
-
-## TE
-
-Tableau des effectifs. Il présente les effectifs selon les critères retenus.
+</div>
