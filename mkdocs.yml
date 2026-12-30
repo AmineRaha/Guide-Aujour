@@ -38,3 +38,4 @@ markdown_extensions:
 extra_css: [assets/guide.css]
 nav:
   - Glossaire: index.md
+  - Notes d’information: notes.md
