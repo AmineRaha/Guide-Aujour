@@ -1,6 +1,6 @@
 site_name: Guide Aujour
 site_url: https://amineraha.github.io/Guide-Aujour/
-site_description: Fiches pratiques et exemples de gestion budgétaire
+site_description: Glossaire des termes et sigles de gestion budgétaire
 theme:
   name: material
   language: fr
@@ -10,7 +10,9 @@ theme:
   features:
     - navigation.tabs
     - navigation.top
-    - navigation.path
+    - navigation.tabs.sticky
+    - toc.integrate
+    - toc.follow
     - search.highlight
     - search.suggest
     - content.code.copy
@@ -32,28 +34,7 @@ plugins:
       locale: fr
       type: date
 markdown_extensions:
-  - admonition
   - attr_list
-  - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
-  - md_in_html
-  - pymdownx.details
-  - pymdownx.tabbed:
-      alternate_style: true
-  - pymdownx.superfences:
-      custom_fences:
-        - name: mermaid
-          class: mermaid
-          format: !!python/name:pymdownx.superfences.fence_code_format
 extra_css: [assets/guide.css]
-extra_javascript: [assets/guide.js]
 nav:
-  - Accueil: index.md
-  - Guide utilisateur: guide.md
-  - Règles de gestion: regles.md
-  - Procédures: procedures.md
-  - Anomalies: anomalies.md
-  - Notes d’information: notes.md
-  - FAQ: faq.md
-  - Glossaire: glossaire.md
+  - Glossaire: index.md

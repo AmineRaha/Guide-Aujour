@@ -1,44 +1,25 @@
----
-hide: [navigation, toc, footer]
----
-<div class="intro" markdown>
+# Glossaire
 
-# Guide Aujour
+## Date d’effet
 
-Retrouvez une procédure, vérifiez un calcul ou identifiez la cause d’un écart.
+Jour à partir duquel un changement s’applique.
 
-[Lire une fiche de poste](guide.md){ .md-button .md-button--primary } [Consulter le glossaire](glossaire.md){ .md-button }
+## Date de référence
 
-</div>
+Jour choisi pour observer une situation.
 
-## Que souhaitez-vous faire ?
+## EB
 
-<div class="grid cards" markdown>
+Entité budgétaire à laquelle un poste est rattaché.
 
--   :material-book-open-outline: **[Guide utilisateur](guide.md)**
+## PB
 
-    Repérer le numéro, l’entité et la date d’effet d’un poste.
+Poste budgétaire.
 
--   :material-scale-balance: **[Règles de gestion](regles.md)**
+## Périmètre
 
-    Comprendre les signes d’un mouvement entre deux entités.
+Ensemble des entités et des postes inclus dans un calcul.
 
--   :material-clipboard-check-outline: **[Procédures](procedures.md)**
+## TE
 
-    Rapprocher deux états d’effectifs étape par étape.
-
--   :material-magnify: **[Anomalies](anomalies.md)**
-
-    Examiner un écart ou une ligne qui semble manquer.
-
--   :material-bullhorn-outline: **[Notes d’information](notes.md)**
-
-    Suivre les changements apportés au guide.
-
--   :material-frequently-asked-questions: **[Questions fréquentes](faq.md)**
-
-    Distinguer deux dates ou interpréter un solde nul.
-
-</div>
-
-Les exemples sont fictifs. Ce guide de démonstration ne constitue pas une procédure officielle.
+Tableau des effectifs. Il présente les effectifs selon les critères retenus.

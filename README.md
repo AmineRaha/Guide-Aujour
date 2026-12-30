@@ -1,6 +1,6 @@
 # Guide Aujour
 
-Portail MkDocs en français. Les cas sont fictifs. Le dépôt et les fichiers publiés sont publics.
+Portail MkDocs en français. Le dépôt et les fichiers publiés sont publics.
 
 ## Travailler sous Windows
 
@@ -12,7 +12,7 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m mkdocs serve
 ```
 
-Ouvrez http://127.0.0.1:8000/ puis modifiez les fichiers de docs/. Pour ajouter une fiche, copiez modeles/fiche.md dans docs/, donnez-lui un nom court et ajoutez son chemin sous nav dans mkdocs.yml. Vérifiez les libellés et utilisez uniquement des données fictives et des captures autorisées et anonymisées avant tout commit.
+Ouvrez http://127.0.0.1:8000/ et modifiez [docs/index.md](docs/index.md). Utilisez un titre de niveau 2 (`## Terme`) pour chaque définition. Le menu latéral reprend automatiquement les titres dans leur ordre d’apparition.
 
 ## Publication
 
